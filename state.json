@@ -610,13 +610,14 @@
     "CC_USDT_PERP": 0.10976
   },
   "last_run": "2026-09-06T13:05:14.229942+00:00",
-  "last_run_utc": "2026-12-01T23:01:29.767449+00:00",
-  "last_match_count": 4,
+  "last_run_utc": "2026-12-02T18:11:09.316579+00:00",
+  "last_match_count": 25,
   "last_run_intervals": [
     "60M",
-    "4H"
+    "4H",
+    "1D"
   ],
-  "last_60m_boundary_ms": 1796158800000,
-  "last_4h_boundary_ms": 1796140800000,
-  "last_1d_boundary_ms": 1795996800000
+  "last_60m_boundary_ms": 1796230800000,
+  "last_4h_boundary_ms": 1796212800000,
+  "last_1d_boundary_ms": 1796083200000
 }
